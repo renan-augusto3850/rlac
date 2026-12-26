@@ -1,0 +1,35 @@
+# Build outputs
+src/bin/
+src/obj/
+bin/
+obj/
+*.o
+*.d
+*.out
+
+# Audio & test media files
+*.wav
+*.rlac
+*.flac
+*.wv
+*.m4a
+*.tta
+*.data
+*.old
+*.svg
+
+# Local notes & editor directories
+.zed/
+.vscode/
+.idea/
+docs/
+notes.txt
+notes.md
+metadata.md
+
+# Test suite artifacts
+tests/.build/
+tests/.tmp/
+tests/__pycache__/
+tests/reports/
+*.pyc

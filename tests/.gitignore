@@ -1,0 +1,6 @@
+.tmp/
+.build/
+__pycache__/
+*.pyc
+reports/*.json
+reports/*.csv
