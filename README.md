@@ -1,5 +1,7 @@
 # RLAC — Renan Lossless Audio Codec
 
+**DISCLAIMER**: The format and API specification are not finished and are subject to change, please use only for testing until a stable release.
+
 **RLAC** (*Renan Lossless Audio Codec*) is a modern, standalone, multithreaded **lossless audio codec** written in C++17 with zero external dependencies. Built for high-efficiency lossless music streaming and large-scale local archiving, RLAC combines competitive compression ratios, fast streaming playback and encoding, and strict end-to-end bit-exact verification.
 
 ---
